@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Подготовка к экзамену по аналитической геометрии</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">АГ</span>
+        <div>
+          <p class="eyebrow">Дипломная подготовка</p>
+          <h1>Экзамен по аналитической геометрии</h1>
+        </div>
+      </div>
+
+      <label class="search-box" for="searchInput">
+        <span>Поиск по сайту</span>
+        <input id="searchInput" type="search" placeholder="Например: эллипс, проекция, ранг">
+      </label>
+
+      <nav class="nav-list" aria-label="Разделы">
+        <a href="#route">Маршрут</a>
+        <a href="#theory">Теория</a>
+        <a href="#algorithms">Алгоритмы задач</a>
+        <a href="#practice">Варианты и решения</a>
+        <a href="#flashcards">Карточки</a>
+        <a href="#checklist">Перед экзаменом</a>
+      </nav>
+
+      <section class="side-panel" aria-labelledby="progressTitle">
+        <h2 id="progressTitle">Прогресс</h2>
+        <div class="progress-meter" aria-hidden="true">
+          <span id="progressBar"></span>
+        </div>
+        <p id="progressText">0 из 12 тем закрыто</p>
+      </section>
+
+      <section class="side-panel" aria-labelledby="timerTitle">
+        <h2 id="timerTitle">Фокус-сессия</h2>
+        <div class="timer" id="timerDisplay">25:00</div>
+        <div class="timer-actions">
+          <button type="button" class="icon-button" id="startTimer" aria-label="Старт">▶</button>
+          <button type="button" class="icon-button" id="pauseTimer" aria-label="Пауза">Ⅱ</button>
+          <button type="button" class="icon-button" id="resetTimer" aria-label="Сброс">↺</button>
+        </div>
+      </section>
+    </aside>
+
+    <main class="content">
+      <section class="hero searchable" data-search="экзамен аналитическая геометрия линейная алгебра варианты решения">
+        <div>
+          <p class="eyebrow">Все материалы из папки собраны в одном месте</p>
+          <h2>Учись по схеме: теория → алгоритм → вариант → самопроверка</h2>
+          <p class="hero-copy">
+            Здесь есть краткая, но подробная теория, пошаговые алгоритмы для типовых задач,
+            24 варианта условий из Word-файла, решения первых 12 вариантов и памятки по линейной алгебре.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#practice">Открыть варианты</a>
+            <a class="secondary-link" href="#algorithms">Повторить алгоритмы</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="Состав материалов">
+          <div><strong>24</strong><span>варианта условий</span></div>
+          <div><strong>12</strong><span>страниц решений</span></div>
+          <div><strong>6</strong><span>типов задач</span></div>
+          <div><strong>2</strong><span>памятки</span></div>
+        </div>
+      </section>
+
+      <section id="route" class="section-block searchable" data-search="маршрут план подготовка расписание">
+        <div class="section-heading">
+          <p class="eyebrow">Как заниматься</p>
+          <h2>Маршрут подготовки</h2>
+        </div>
+
+        <div class="route-grid">
+          <article class="study-card">
+            <span class="step-number">1</span>
+            <h3>Закрыть базовые формулы</h3>
+            <p>Повтори векторы, прямые, плоскости, расстояния, углы и канонические кривые. Не учи формулы отдельно: сразу привязывай каждую к типовой задаче.</p>
+          </article>
+          <article class="study-card">
+            <span class="step-number">2</span>
+            <h3>Выучить 6 алгоритмов</h3>
+            <p>Каждый вариант построен вокруг повторяющихся сценариев. Если знаешь порядок действий, вычисления становятся механическими.</p>
+          </article>
+          <article class="study-card">
+            <span class="step-number">3</span>
+            <h3>Решать условия без подсказок</h3>
+            <p>Открой вариант из раздела практики, выпиши данные, реши на бумаге, затем сравни с решением или с алгоритмом.</p>
+          </article>
+          <article class="study-card">
+            <span class="step-number">4</span>
+            <h3>Разобрать ошибки</h3>
+            <p>После каждого варианта записывай не только неверный ответ, но и место сбоя: формула, знак, нормальный вектор, параметр, арифметика.</p>
+          </article>
+        </div>
+
+        <div class="study-band">
+          <div>
+            <h3>Минимальный план на 3 дня</h3>
+            <ol class="clean-list">
+              <li><strong>День 1:</strong> векторы, прямые, плоскости, задачи 1-4, варианты 1-4.</li>
+              <li><strong>День 2:</strong> эллипс, гипербола, парабола, касательные, задачи 5-6, варианты 5-8.</li>
+              <li><strong>День 3:</strong> смешанная тренировка, варианты 9-12, карточки, контрольный прогон без решений.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Если есть неделя</h3>
+            <p>Первые 3 дня закрой теорию и типовые задачи. Дни 4-5 решай по 3-4 варианта. День 6 посвяти ошибкам. День 7 оставь под легкое повторение формул и один вариант на время.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="theory" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Опорный конспект</p>
+          <h2>Теория, которая нужна для этих вариантов</h2>
+        </div>
+
+        <div class="theory-grid">
+          <article class="theory-block searchable" data-search="вектор координаты длина скалярное произведение коллинеарность перпендикулярность">
+            <label class="done-toggle"><input type="checkbox" data-topic="vectors"> закрыто</label>
+            <h3>1. Векторы в координатах</h3>
+            <p>Если A(x₁, y₁, z₁), B(x₂, y₂, z₂), то AB = (x₂ - x₁, y₂ - y₁, z₂ - z₁).</p>
+            <ul class="formula-list">
+              <li>|a| = √(a₁² + a₂² + a₃²)</li>
+              <li>a · b = a₁b₁ + a₂b₂ + a₃b₃</li>
+              <li>cos φ = (a · b) / (|a||b|)</li>
+              <li>a ⟂ b ⇔ a · b = 0</li>
+              <li>a ∥ b ⇔ координаты пропорциональны</li>
+            </ul>
+            <p class="note">В задачах на параллельность прямых всегда сравнивай направляющие векторы, а не сами уравнения.</p>
+          </article>
+
+          <article class="theory-block searchable" data-search="векторное произведение нормаль плоскость грань пирамида угол">
+            <label class="done-toggle"><input type="checkbox" data-topic="cross"> закрыто</label>
+            <h3>2. Векторное произведение</h3>
+            <p>Вектор a × b перпендикулярен и к a, и к b. Поэтому он сразу дает нормаль к плоскости, построенной на двух неколлинеарных векторах.</p>
+            <div class="formula-box">
+              a × b = (a₂b₃ - a₃b₂, a₃b₁ - a₁b₃, a₁b₂ - a₂b₁)
+            </div>
+            <p>Для грани ABC удобно брать AB и AC, затем n = AB × AC. Для грани ABD берут AB и AD.</p>
+          </article>
+
+          <article class="theory-block searchable" data-search="прямая на плоскости общее уравнение параметрическое расстояние">
+            <label class="done-toggle"><input type="checkbox" data-topic="line2d"> закрыто</label>
+            <h3>3. Прямая на плоскости</h3>
+            <p>Общее уравнение прямой: Ax + By + C = 0.</p>
+            <ul class="formula-list">
+              <li>нормальный вектор: n = (A, B)</li>
+              <li>направляющий вектор: s = (-B, A)</li>
+              <li>параметрический вид: x = x₀ + at, y = y₀ + bt, где s = (a, b)</li>
+              <li>расстояние от точки M(x₀, y₀): ρ = |Ax₀ + By₀ + C| / √(A² + B²)</li>
+            </ul>
+            <p class="note">Для расстояния между параллельными прямыми достаточно взять любую точку одной прямой и подставить ее в формулу расстояния до другой.</p>
+          </article>
+
+          <article class="theory-block searchable" data-search="плоскость пространство нормальный вектор расстояние симметрия">
+            <label class="done-toggle"><input type="checkbox" data-topic="plane"> закрыто</label>
+            <h3>4. Плоскость в пространстве</h3>
+            <p>Уравнение плоскости: Ax + By + Cz + D = 0, нормаль n = (A, B, C).</p>
+            <ul class="formula-list">
+              <li>через точку M₀: A(x - x₀) + B(y - y₀) + C(z - z₀) = 0</li>
+              <li>расстояние до точки M: ρ = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²)</li>
+              <li>проекция точки на плоскость: H = M - ((n · M + D) / |n|²)n</li>
+              <li>симметричная точка: M' = M - 2((n · M + D) / |n|²)n</li>
+            </ul>
+          </article>
+
+          <article class="theory-block searchable" data-search="прямая в пространстве проекция точки параметр t">
+            <label class="done-toggle"><input type="checkbox" data-topic="line3d"> закрыто</label>
+            <h3>5. Прямая в пространстве</h3>
+            <p>Параметрический вид: r = M₀ + ts. В координатах: x = x₀ + at, y = y₀ + bt, z = z₀ + ct.</p>
+            <div class="formula-box">
+              t = ((P - M₀) · s) / (s · s), затем H = M₀ + ts
+            </div>
+            <p>Эта формула дает основание перпендикуляра из точки P на прямую, то есть ортогональную проекцию.</p>
+          </article>
+
+          <article class="theory-block searchable" data-search="угол между плоскостями гранями прямой нормалями">
+            <label class="done-toggle"><input type="checkbox" data-topic="angles"> закрыто</label>
+            <h3>6. Углы</h3>
+            <ul class="formula-list">
+              <li>между векторами: cos φ = (a · b) / (|a||b|)</li>
+              <li>между плоскостями: cos φ = |n₁ · n₂| / (|n₁||n₂|)</li>
+              <li>между прямой и плоскостью: sin α = |s · n| / (|s||n|)</li>
+            </ul>
+            <p class="note">В задачах на угол между гранями обычно берут угол между нормалями. Модуль нужен, если требуется острый угол.</p>
+          </article>
+
+          <article class="theory-block wide searchable" data-search="эллипс гипербола парабола фокус директриса эксцентриситет касательная">
+            <label class="done-toggle"><input type="checkbox" data-topic="conics"> закрыто</label>
+            <h3>7. Кривые второго порядка</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Кривая</th>
+                    <th>Канонический вид</th>
+                    <th>Главные параметры</th>
+                    <th>Касательная в точке</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Эллипс</td>
+                    <td>x²/a² + y²/b² = 1, a &gt; b</td>
+                    <td>c² = a² - b²; e = c/a; F(±c, 0); директрисы x = ±a²/c; p = b²/a</td>
+                    <td>xx₀/a² + yy₀/b² = 1</td>
+                  </tr>
+                  <tr>
+                    <td>Гипербола</td>
+                    <td>x²/a² - y²/b² = 1</td>
+                    <td>c² = a² + b²; e = c/a; F(±c, 0); асимптоты y = ±(b/a)x</td>
+                    <td>xx₀/a² - yy₀/b² = 1</td>
+                  </tr>
+                  <tr>
+                    <td>Парабола</td>
+                    <td>y² = 2px</td>
+                    <td>F(p/2, 0); директриса x = -p/2; ось Ox</td>
+                    <td>yy₀ = p(x + x₀)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Если в уравнении стоят числа перед x² и y², сначала приведи его к виду с единицей справа. Например, 9x² + 25y² = 450 превращается в x²/50 + y²/18 = 1.</p>
+          </article>
+
+          <article class="theory-block searchable" data-search="отражение луч фокус эллипс касательная">
+            <label class="done-toggle"><input type="checkbox" data-topic="reflection"> закрыто</label>
+            <h3>8. Отражение луча от эллипса</h3>
+            <p>Ключевое свойство эллипса: касательная в точке M образует равные углы с фокальными радиусами MF₁ и MF₂. Поэтому луч, идущий из одного фокуса, после отражения идет через второй фокус.</p>
+            <ol class="clean-list">
+              <li>Найди фокусы по c² = a² - b².</li>
+              <li>Найди точку M пересечения падающего луча с эллипсом.</li>
+              <li>Построй прямую через M и второй фокус.</li>
+              <li>Запиши уравнение отраженного луча и проверь направление.</li>
+            </ol>
+          </article>
+
+          <article class="theory-block searchable" data-search="матрицы определитель обратная матрица крамер гаусс ранг">
+            <label class="done-toggle"><input type="checkbox" data-topic="linear"> закрыто</label>
+            <h3>9. Линейная алгебра: минимум</h3>
+            <ul class="formula-list">
+              <li>det [[a,b],[c,d]] = ad - bc</li>
+              <li>A⁻¹ для 2×2: (1/det A) [[d,-b],[-c,a]], если det A ≠ 0</li>
+              <li>Система имеет единственное решение, если det A ≠ 0</li>
+              <li>Метод Гаусса: приводим расширенную матрицу к ступенчатому виду</li>
+              <li>Ранг матрицы равен числу ненулевых строк после элементарных преобразований</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="algorithms" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Типовые задачи</p>
+          <h2>Пошаговые алгоритмы решения</h2>
+        </div>
+
+        <div class="algorithm-list">
+          <article class="algorithm-card searchable" data-search="задача 1 параллельные прямые расстояние">
+            <label class="done-toggle"><input type="checkbox" data-topic="task1"> закрыто</label>
+            <h3>Задача 1. Параллельность прямых и расстояние между ними</h3>
+            <ol class="clean-list">
+              <li>Для прямой Ax + By + C = 0 выпиши n = (A, B) и s = (-B, A).</li>
+              <li>Для параметрической прямой x = x₀ + at, y = y₀ + bt выпиши s = (a, b).</li>
+              <li>Докажи параллельность: s₂ = λs₁ или координаты направляющих пропорциональны.</li>
+              <li>Возьми точку второй прямой при t = 0.</li>
+              <li>Подставь точку в формулу расстояния до первой прямой.</li>
+            </ol>
+            <p class="control">Контроль: расстояние всегда неотрицательное; если получилось 0, прямые совпадают или точка попала на первую прямую.</p>
+          </article>
+
+          <article class="algorithm-card searchable" data-search="задача 2 пирамида угол между гранями нормальные векторы">
+            <label class="done-toggle"><input type="checkbox" data-topic="task2"> закрыто</label>
+            <h3>Задача 2. Угол между гранями пирамиды</h3>
+            <ol class="clean-list">
+              <li>Построй два вектора в первой грани, например AB и AC.</li>
+              <li>Найди нормаль n₁ = AB × AC.</li>
+              <li>Построй два вектора во второй грани, например AB и AD.</li>
+              <li>Найди нормаль n₂ = AB × AD.</li>
+              <li>Вычисли cos φ = |n₁ · n₂| / (|n₁||n₂|).</li>
+              <li>Запиши φ = arccos(...), при необходимости дай приближение в градусах.</li>
+            </ol>
+            <p class="control">Контроль: если нормали пропорциональны, грани параллельны; если скалярное произведение 0, грани перпендикулярны.</p>
+          </article>
+
+          <article class="algorithm-card searchable" data-search="задача 3 проекция точки на прямую">
+            <label class="done-toggle"><input type="checkbox" data-topic="task3"> закрыто</label>
+            <h3>Задача 3. Проекция точки на прямую</h3>
+            <ol class="clean-list">
+              <li>Из канонического или параметрического уравнения прямой выпиши точку M₀ и направляющий вектор s.</li>
+              <li>Составь вектор M₀P.</li>
+              <li>Найди t = (M₀P · s) / (s · s).</li>
+              <li>Подставь t в H = M₀ + ts.</li>
+              <li>Проверь, что PH · s = 0.</li>
+            </ol>
+            <p class="control">Контроль: точка H должна лежать на прямой, а отрезок PH должен быть перпендикулярен направляющему вектору.</p>
+          </article>
+
+          <article class="algorithm-card searchable" data-search="задача 4 симметричная точка относительно плоскости">
+            <label class="done-toggle"><input type="checkbox" data-topic="task4"> закрыто</label>
+            <h3>Задача 4. Точка, симметричная относительно плоскости</h3>
+            <ol class="clean-list">
+              <li>Выпиши нормаль плоскости n = (A, B, C).</li>
+              <li>Вычисли q = (Ax₀ + By₀ + Cz₀ + D) / (A² + B² + C²).</li>
+              <li>Найди основание перпендикуляра H = M - qn.</li>
+              <li>Найди отраженную точку M' = M - 2qn.</li>
+              <li>Проверь, что середина MM' лежит на плоскости.</li>
+            </ol>
+            <p class="control">Контроль: если исходная точка уже лежит на плоскости, q = 0 и M' = M.</p>
+          </article>
+
+          <article class="algorithm-card searchable" data-search="задача 5 эллипс гипербола параметры вершины фокусы директрисы касательная">
+            <label class="done-toggle"><input type="checkbox" data-topic="task5"> закрыто</label>
+            <h3>Задача 5. Параметры кривой второго порядка</h3>
+            <ol class="clean-list">
+              <li>Приведи уравнение к каноническому виду с правой частью 1.</li>
+              <li>Определи тип кривой: эллипс, гипербола или парабола.</li>
+              <li>Выпиши a², b², затем a, b.</li>
+              <li>Найди c, e, фокусы, вершины, директрисы и фокальный параметр.</li>
+              <li>Проверь, лежит ли заданная точка на кривой.</li>
+              <li>Запиши касательную через стандартную формулу.</li>
+            </ol>
+            <p class="control">Контроль: для эллипса c² = a² - b², для гиперболы c² = a² + b². Это частая точка ошибки.</p>
+          </article>
+
+          <article class="algorithm-card searchable" data-search="задача 6 отражение луча эллипс фокусы">
+            <label class="done-toggle"><input type="checkbox" data-topic="task6"> закрыто</label>
+            <h3>Задача 6. Отраженный луч от эллипса</h3>
+            <ol class="clean-list">
+              <li>Приведи эллипс к каноническому виду и найди фокусы.</li>
+              <li>Запиши падающий луч как прямую и найди его пересечение M с эллипсом.</li>
+              <li>Используй фокальное свойство: отраженный луч идет через второй фокус.</li>
+              <li>Составь уравнение прямой через M и второй фокус.</li>
+              <li>Проверь, что выбран именно отраженный луч, а не противоположное направление этой же прямой.</li>
+            </ol>
+            <p class="control">Контроль: если луч выходит из F₁, после отражения он проходит через F₂; если выходит из F₂, проходит через F₁.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="practice" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Практика</p>
+          <h2>Варианты, решения и памятки</h2>
+          <p>Открывай условие, решай на бумаге, затем сверяйся с решением. Клик по странице откроет ее крупно.</p>
+        </div>
+
+        <div class="practice-toolbar">
+          <div class="filter-group" aria-label="Фильтр материалов">
+            <button type="button" class="filter-button active" data-filter="all">Все</button>
+            <button type="button" class="filter-button" data-filter="variant">Условия 1-24</button>
+            <button type="button" class="filter-button" data-filter="solution">Решения</button>
+            <button type="button" class="filter-button" data-filter="memo">Памятки</button>
+          </div>
+          <p id="galleryCount">Материалы загружаются...</p>
+        </div>
+
+        <div id="imageGrid" class="image-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="flashcards" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Быстрое повторение</p>
+          <h2>Карточки самопроверки</h2>
+        </div>
+        <div class="flashcard-actions">
+          <button type="button" class="secondary-link as-button" id="shuffleCards">Перемешать</button>
+          <button type="button" class="secondary-link as-button" id="showAllAnswers">Показать ответы</button>
+        </div>
+        <div id="flashcardGrid" class="flashcard-grid"></div>
+      </section>
+
+      <section id="checklist" class="section-block searchable" data-search="перед экзаменом ошибки чеклист контроль">
+        <div class="section-heading">
+          <p class="eyebrow">Финальная проверка</p>
+          <h2>Что проверить перед экзаменом</h2>
+        </div>
+        <div class="check-grid">
+          <article class="study-card">
+            <h3>Формулы должны вспоминаться без поиска</h3>
+            <ul class="formula-list">
+              <li>расстояние от точки до прямой и плоскости;</li>
+              <li>проекция точки на прямую;</li>
+              <li>симметрия относительно плоскости;</li>
+              <li>угол между плоскостями через нормали;</li>
+              <li>параметры эллипса, гиперболы, параболы;</li>
+              <li>касательные к каноническим кривым.</li>
+            </ul>
+          </article>
+          <article class="study-card">
+            <h3>Типовые ошибки</h3>
+            <ul class="formula-list">
+              <li>путать нормальный и направляющий вектор прямой;</li>
+              <li>забывать модуль в расстоянии;</li>
+              <li>использовать c² = a² - b² для гиперболы;</li>
+              <li>терять знак D в уравнении плоскости;</li>
+              <li>считать угол между гранями без нормалей;</li>
+              <li>не проверять, лежит ли точка касания на кривой.</li>
+            </ul>
+          </article>
+          <article class="study-card">
+            <h3>Режим контрольного прогона</h3>
+            <p>Поставь таймер на 90 минут. Возьми один незнакомый вариант из условий 13-24. Решай без подсказок. После этого открой алгоритмы и отметь, какой тип задачи забрал больше всего времени.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="imageModal" aria-hidden="true" role="dialog" aria-label="Просмотр страницы">
+    <div class="modal-bar">
+      <strong id="modalTitle">Страница</strong>
+      <button type="button" class="icon-button light" id="closeModal" aria-label="Закрыть">×</button>
+    </div>
+    <img id="modalImage" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
